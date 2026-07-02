@@ -1,0 +1,13 @@
+.categories {
+  padding: 15px;
+}
+
+.categories button {
+  margin-right: 10px;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 20px;
+  background: white;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0,0,0,.2);
+}
